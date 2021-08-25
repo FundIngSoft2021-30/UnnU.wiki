@@ -1,1 +1,2 @@
-[[https://github.com/FundIngSoft2021-30/UnnU/blob/main/images/logo.png|alt=logo]]
+[[https://github.com/FundIngSoft2021-30/UnnU/blob/main/images/logo.png|alt=logo|width="120px" |height="120px"]]
+   <img src="https://github.com/FundIngSoft2021-30/UnnU/blob/main/images/logo.png" alt="unnu-logo" width="120px" height="120px"/>
