@@ -1,1 +1,1 @@
-!images/logo.png!
+[[https://github.com/FundIngSoft2021-30/UnnU/blob/main/images/logo.png|alt=logo]]
